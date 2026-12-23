@@ -1,0 +1,9 @@
+{
+  "name": "PeakDangoMusicLite",
+  "version_number": "1.0.0",
+  "website_url": "",
+  "description": "PEAK 悬浮歌词 Lite，基于 1.3.3 的 Dango 世界歌词与屏幕歌词，适配 PEAK 3.2.0，支持 BLF/LX、原版网易云及本地字体。作者：布洛芬。",
+  "dependencies": [
+    "BepInEx-BepInExPack_PEAK-5.4.75301"
+  ]
+}
